@@ -1,0 +1,3 @@
+<resources>
+    <style name="Theme.ChargeWatt" parent="android:Theme.Material.NoActionBar" />
+</resources>
